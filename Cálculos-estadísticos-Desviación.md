@@ -8,6 +8,8 @@ El código usado para este menú es:
 
 -Al elegir el parametro con el que se quiere trabajar nos aparecerá un nuevo menú que nos dará a elegir entre si queremos calcular la media o la desviación típica de los datos del parametro:
 
+![Captura de pantalla (54)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/df52e666-83f8-400a-a957-6f84cf2dc8be)
+
 ![Captura de pantalla (37)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/853908df-2aed-4712-8813-129fafad08dd)
 
 -Si elegimos la opción de desviación típica lo primero que nos pedirá será introducir el número de datos con los que queremos trabajar, el número tendrá que ser menor que el número de datos reales que hay, si no nos lo volverá a pedir hasta que se introduzca correctamente:
