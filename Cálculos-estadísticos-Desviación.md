@@ -6,7 +6,7 @@ El código usado para este menú es:
 
 ![Captura de pantalla (35)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/70bf935f-eb98-4f7d-8b53-d350bd698981)
 
--Al elegir el parametro con el que se quiere trabajar nos aparecerá un nuevo menú que nos dará a elegir entre si queremos calcular la media o la desviación típica de los datos del parametro:
+-Al elegir el parametro con el que se quiere trabajar nos aparecerá un nuevo menú que nos dará a elegir entre si queremos calcular la media o la desviación típica de los datos del párametro:
 
 ![Captura de pantalla (54)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/df52e666-83f8-400a-a957-6f84cf2dc8be)
 
