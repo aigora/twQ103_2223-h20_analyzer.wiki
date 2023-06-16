@@ -26,7 +26,7 @@ return 0;
 
 }
 
-Lo siguiente que hará el programa será leer los datos implementado para que no lea la cabecera del fichero además de contar el número de registros (datos) que hay dentro del fichero:
+Lo siguiente que hará el programa será leer los datos, programado para que no lea la cabecera del fichero, además de contar el número de registros (datos) que hay dentro del fichero:
 
 // Leer y descartar la cabecera
 
