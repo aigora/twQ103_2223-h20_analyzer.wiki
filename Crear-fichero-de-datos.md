@@ -1,0 +1,10 @@
+Al elegir la opción tres del primer menú de opciones accederemos a la parte del programa de crear un fichero de datos desde cero. Para ello usaremos una función llamada crearFicheroDatos, en ella lo primero que se le pedirá al usuario serán datos básicos como el año de creación del fichero, el mes y el lugar de creación y creará un archivo con un nombre creado uniendo los datos introducidos:
+
+![Captura de pantalla (66)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/0880cb09-4578-408c-b1e2-144a85cba57d)
+
+El programa nos indicará si el fichero ha sido creado con éxito y nos pedirá introducir el número de fuentes:
+
+![Captura de pantalla (67)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/1e4256ca-fbfe-4b41-9195-dfd38b721f9d)
+
+Procederá a pedir todos los datos de todas las fuentes.
+
