@@ -1,4 +1,4 @@
-Si el usuario ha elegido una opción que necesite abrir y leer un fichero lo primero que nos pedirá esta opción será pedirnos el nombre del fichero a analizar, nos lo abrirá en modo lectura y nos indicará si hay algún error al abrir el fichero:
+Si el usuario ha elegido una opción que necesite abrir y leer un fichero lo primero que hará esta opción será pedirnos el nombre del fichero a analizar, nos lo abrirá en modo lectura y nos indicará si hay algún error al abrir el fichero:
  
 ![Abrir fichero (2)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/4cbeed20-ec29-4c76-a53c-05142fe831df)
 
