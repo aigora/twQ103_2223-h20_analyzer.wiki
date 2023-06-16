@@ -9,13 +9,21 @@ Si hay algún error:
 Esto lo hemos implementado con el siguiente codigo:
 
 fflush(stdin);
+
 system("cls"); // Para que no salga el texto anterior al elegir la opción
+
 printf("\nIntroduce el nombre del fichero incluyendo el txt:\n");
+
 gets(nombre);
+
 fentrada = fopen(nombre, "rb");
+
 if (fentrada == NULL) {
+
 printf("Error, no se puede abrir el fichero.\n");
+
 return 0;
+
 }
 
 Lo siguiente que hará el programa será leer los datos implementado para que no lea la cabecera del fichero además de contar el número de registros (datos) que hay dentro del fichero:
@@ -23,9 +31,13 @@ Lo siguiente que hará el programa será leer los datos implementado para que no
 // Leer y descartar la cabecera
 
 i=0;
+
 fscanf(fentrada, "%[^\n]%*c", cabecera);
+
 while (fscanf(fentrada, "%s %f %d %d %d", datos[i].parametros, &datos[i].ph, &datos[i].conductividad, &datos[i].turbidez, &datos[i].coliformes) != EOF) {
+
 i++;
+
 }
 					
 // obtenemos el numero de registros leidos del fichero	
@@ -39,8 +51,13 @@ Por último pediremos al usuario con cuantos de los datos quiere trabajar(el pro
 Código utilizado para esta opción:
 
 do{
+
 system("cls");
+
 printf("Introduce el numero de fuentes:\n");
+
 printf("El numero de datos no debe superar el numero de registros del fichero: %d\n",numRegistros);
+
 scanf("%d", &numDatos);
+
 }while (numDatos > numRegistros); 
