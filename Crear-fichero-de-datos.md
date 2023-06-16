@@ -6,5 +6,8 @@ El programa nos indicará si el fichero ha sido creado con éxito y nos pedirá 
 
 ![Captura de pantalla (67)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/1e4256ca-fbfe-4b41-9195-dfd38b721f9d)
 
-Procederá a pedir todos los datos de todas las fuentes.
+Procederá a pedir todos los datos de todas las fuentes. Una vez terminado nos indicará si se ha creado con éxito:
+
+![Captura de pantalla (70)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/8fc3e2c2-ce68-433c-b75e-994988797827)
+
 
