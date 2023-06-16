@@ -8,41 +8,13 @@ Si hay algún error:
 
 Esto lo hemos implementado con el siguiente codigo:
 
-fflush(stdin);
-
-system("cls"); // Para que no salga el texto anterior al elegir la opción
-
-printf("\nIntroduce el nombre del fichero incluyendo el txt:\n");
-
-gets(nombre);
-
-fentrada = fopen(nombre, "rb");
-
-if (fentrada == NULL) {
-
-printf("Error, no se puede abrir el fichero.\n");
-
-return 0;
-
-}
+![Captura de pantalla (12)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/0e545d59-277b-45c2-a721-e6c8002cff10)
 
 Lo siguiente que hará el programa será leer los datos, programado para que no lea la cabecera del fichero, además de contar el número de registros (datos) que hay dentro del fichero:
 
 // Leer y descartar la cabecera
 
-i=0;
-
-fscanf(fentrada, "%[^\n]%*c", cabecera);
-
-while (fscanf(fentrada, "%s %f %d %d %d", datos[i].parametros, &datos[i].ph, &datos[i].conductividad, &datos[i].turbidez, &datos[i].coliformes) != EOF) {
-
-i++;
-
-}
-					
-// obtenemos el numero de registros leidos del fichero	
-								
-numRegistros = i;
+![Captura de pantalla (14)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/a7f1b8ce-c8e8-4355-a534-baec7b42ada6)
 
 Por último pediremos al usuario con cuantos de los datos quiere trabajar(el programa nos indicará cuantos datos tenemos), si tiene por ejemplo 26 fuentes y solo quiere trabajar con 20 el programa cojerá los primeros 20 datos para trabajar con ellos:
   
@@ -50,14 +22,5 @@ Por último pediremos al usuario con cuantos de los datos quiere trabajar(el pro
 
 Código utilizado para esta opción:
 
-do{
+![Captura de pantalla (17)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/125b9e84-b902-406d-a30f-b12cebfc9558)
 
-system("cls");
-
-printf("Introduce el numero de fuentes:\n");
-
-printf("El numero de datos no debe superar el numero de registros del fichero: %d\n",numRegistros);
-
-scanf("%d", &numDatos);
-
-}while (numDatos > numRegistros); 
