@@ -7,5 +7,5 @@ Con ella nos permitirá, una vez acabado lo que se quería hacer, pulsar cualqui
 
 - Función system("cls"):
 Esta función que implementa la mejora de la presentación del programa al momento de ejecutarlo nos permite que al elegir o completar una opción el nuevo texto que aparecerá dentro del programa lo hará sin tener encima lo ejecutado previamente, es decir, aparecerá en una hoja nueva.  
-
  
+![Captura de pantalla (77)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/10d0e926-3467-4b4b-b434-572cf1bc3649)
