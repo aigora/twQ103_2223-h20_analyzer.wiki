@@ -16,6 +16,7 @@ Los resultados obtenidos se imprimiran dentro de la función void y nos aparecer
 
 ![Captura de pantalla (60)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/d64cd596-3517-47dd-a685-810d1f1de025)
 
-![Captura de pantalla (61)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/11d31584-160d-4e82-bfb6-3831307dec0a)
+![Captura de pantalla (62)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/007d2ce0-edcf-4bba-9cd0-0fb3730c385d)
+
 
 
