@@ -10,4 +10,12 @@ Procederá a pedir todos los datos de todas las fuentes. Una vez terminado nos i
 
 ![Captura de pantalla (70)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/8fc3e2c2-ce68-433c-b75e-994988797827)
 
+Código usado:
+
+![Captura de pantalla (81)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/4c5fa077-aa67-42bc-8c0e-9be4a35f7351)
+
+![Captura de pantalla (82)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/820ff0b6-d7a1-4df1-a587-8994591a3a2e)
+
+![Captura de pantalla (83)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/921f9123-09a4-4abc-be6e-7d63e36719c1)
+
 
