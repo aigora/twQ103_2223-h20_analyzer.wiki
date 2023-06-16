@@ -12,7 +12,7 @@ Usaremos una función llamada obtener mayor y menor dato de tipo void que luego 
 
 ![Captura de pantalla (58)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/701033cd-59b0-48b1-b218-f5ede6af0ce3)
 
-Los resultados obtenidos se imprimiran dentro de la función void y nos aparecerán por pantalla:
+Los resultados obtenidos se imprimirán dentro de la función void y nos aparecerán por pantalla:
 
 ![Captura de pantalla (60)](https://github.com/aigora/twQ103_2223-h20_analyzer/assets/82943512/d64cd596-3517-47dd-a685-810d1f1de025)
 
